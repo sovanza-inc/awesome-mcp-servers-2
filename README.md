@@ -518,6 +518,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - [Remote MCP](https://github.com/ssut/Remote-MCP) - Solution to Remote MCP Communication, enabling effortless integration for centralized management of Model Context
 - [yamcp](https://github.com/hamidra/yamcp) - A Model Context Workspace Manager. Oraganize your MCP servers in local workspaces (coding, design, research, ...), scan, monitor, and integrate each workspace with AI apps via a unified CLI.
 - [ToolHive](https://github.com/StacklokLabs/toolhive) - A lightweight utility designed to simplify the deployment and management of MCP servers, ensuring ease of use, consistency, and security through containerization.
+- <img src="https://sariea.com/favicon.ico" height="14" alt="Sariea Logo" /> **[Sariea](https://github.com/sovanza-inc/sariea-monorepo/tree/main/mcp_server)** - Browse, register, and book home & professional services on Sariea — Saudi Arabia's on-demand services marketplace. Remote MCP server at `https://mcp.sariea.com/mcp` (OAuth via phone OTP), 8 tools covering the catalog and full bidding-request lifecycle.
 
 <br />
 
